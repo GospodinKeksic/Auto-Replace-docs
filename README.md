@@ -46,7 +46,7 @@ Built with Python and a modern UI using `customtkinter`.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/batch-document-replacer.git
+git clone https://github.com/GospodinKeksic/batch-document-replacer.git
 cd batch-document-replacer
 ```
 
